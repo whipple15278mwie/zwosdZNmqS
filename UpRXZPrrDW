@@ -1,0 +1,27 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def is_even(num):
+    return num % 2 == 0
+
+random_num = generate_random_number()
+if is_even(random_num):
+    print(f"{random_num} is even")
+else:
+    print(f"{random_num} is odd")
+
+for i in range(10):
+    print(f"Square of {i} is {i*i}")
+
+names = ["Alice", "Bob", "Charlie"]
+random_name = random.choice(names)
+print(f"Random name: {random_name}")
+
+for _ in range(5):
+    print(random.random())
+
+colors = ["red", "blue", "green", "yellow"]
+random.shuffle(colors)
+print(f"Shuffled colors: {colors}")
